@@ -1,4 +1,4 @@
-# Laborator 11 – Aplicație Spring Boot pentru gestiunea evenimentelor
+# Aplicație Spring Boot pentru gestiunea evenimentelor
 
 ## 📌 Descriere
 Această aplicație web implementează operațiile **CRUD** asupra unei tabele de evenimente, folosind **Spring Boot**, **Spring Data JPA** și **REST API**.
